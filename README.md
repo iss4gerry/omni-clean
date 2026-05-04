@@ -1,4 +1,4 @@
-# OmniClean CLI 🧼
+# OmniClean CLI 
 **Professional-grade static analysis tool to hunt down unused code.**
 
 OmniClean is a lightweight command-line utility designed to keep your codebase lean and maintainable. It scans your project directories to identify functions, classes, and global variables that are defined but never referenced anywhere else in the project.
